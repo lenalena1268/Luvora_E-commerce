@@ -38,6 +38,11 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
     'accounts',
+    'products',
+    'interactions',
+    'orders',
+    'notifications',
+    'chat',
     'rest_framework',
     'corsheaders',
 ]
@@ -79,7 +84,7 @@ WSGI_APPLICATION = 'config.wsgi.application'
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql',
-        'NAME': 'luvora_db',
+        'NAME': 'luvora_dev',
         'USER' : 'postgres',
         'PASSWORD':'4591',
         'HOST':'localhost',
@@ -138,3 +143,10 @@ CORS_ALLOWED_ORIGINS = [
     "http://localhost:5173",
     "http://127.0.0.1:5173",
 ]
+
+
+AUTH_USER_MODEL = "accounts.User"
+
+DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
+
+USE_TZ = False
